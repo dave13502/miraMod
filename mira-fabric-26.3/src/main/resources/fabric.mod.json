@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "miramod",
+  "version": "${version}",
+  "name": "Mira",
+  "description": "Eine Begleiterin, die sich merkt, wie du sie behandelst.",
+  "authors": ["du"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.miramod.MiraMod"],
+    "client": ["com.miramod.client.MiraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
